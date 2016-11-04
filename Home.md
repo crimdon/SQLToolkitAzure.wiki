@@ -2,7 +2,7 @@
 
 ## What is SQL Toolkit for Azure?
 
-SQL Toolkit is an extension for [Team Foundation Server](https://www.visualstudio.com/tfs/)
+SQL Toolkit is an extension for [Visual Studio Team Services](https://www.visualstudio.com/vsts-test/)
 
 ## What Is SQL Toolkit for Azure for?
 
